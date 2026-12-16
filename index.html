@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ayub Sultan Shetsandi – Cloud and DevOps Engineer</title>
+<meta name="claude:search" content="Personal portfolio for a cloud and DevOps engineer. Neon dark page with a live data-flow network in the background, an animated CI/CD pipeline strip, skill cards, AWS and Kubernetes project cards with architecture flows, education and contact links. Like a developer portfolio site.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Sora:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f5fb;--tx:#14162b;--mu:#555a7a;--card:rgba(255,255,255,.84);--bd:rgba(60,70,160,.2);--ac:#4a3bd6;--pk:#d02fc4;--cy:#0b7fd1;--chip:rgba(74,59,214,.1)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#05060f;--tx:#eef0ff;--mu:#a3abd6;--card:rgba(10,12,34,.76);--bd:rgba(125,139,255,.24);--ac:#9db9ff;--pk:#e24bd8;--cy:#35c3ff;--chip:rgba(125,139,255,.15)}}
+:root[data-theme="dark"]{--bg:#05060f;--tx:#eef0ff;--mu:#a3abd6;--card:rgba(10,12,34,.76);--bd:rgba(125,139,255,.24);--ac:#9db9ff;--pk:#e24bd8;--cy:#35c3ff;--chip:rgba(125,139,255,.15)}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(64px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.65 Inter,system-ui,sans-serif;padding-bottom:env(safe-area-inset-bottom,0px)}
+canvas{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+nav{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--bd);backdrop-filter:blur(10px);padding:env(safe-area-inset-top,0px) 16px 0}
+nav div{max-width:960px;margin:0 auto;height:56px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+nav b{font:800 18px Sora,sans-serif;background:linear-gradient(90deg,var(--cy),var(--pk));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav span a{color:var(--mu);text-decoration:none;font-size:14px;margin-left:14px}
+nav span a:hover{color:var(--tx)}
+main{position:relative;z-index:1;max-width:960px;margin:0 auto;padding:0 20px 56px}
+a:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.hero{padding:9vh 0 6vh}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--bd);background:var(--card);border-radius:99px;padding:5px 14px;font-size:13px;color:var(--mu)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#2fd08a;animation:pu 1.8s infinite}
+@keyframes pu{50%{opacity:.3}}
+h1{font:800 clamp(40px,10.5vw,92px)/1 Sora,sans-serif;letter-spacing:-.035em;margin:22px 0 14px}
+h1 b{background:linear-gradient(90deg,var(--cy),var(--pk),#a64cf5,var(--cy));background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 7s linear infinite}
+@keyframes sh{to{background-position:250% 0}}
+.role{font:600 clamp(19px,3.8vw,28px) Sora,sans-serif;margin:0 0 6px}
+.mu{color:var(--mu)}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 34px}
+a.btn{color:var(--tx);text-decoration:none;border:1px solid var(--bd);background:var(--card);padding:11px 20px;border-radius:10px;font-weight:500;transition:transform .15s,border-color .15s}
+a.btn:hover{transform:translateY(-2px);border-color:var(--ac)}
+a.btn.p{background:linear-gradient(90deg,#3b6cf0,#b13ae0);border-color:transparent;color:#fff}
+.pipe{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;position:relative;padding:18px 12px;background:var(--card);border:1px solid var(--bd);border-radius:14px;overflow:hidden}
+.pipe:before{content:"";position:absolute;left:0;right:0;top:34px;height:2px;background:linear-gradient(90deg,transparent,var(--cy),var(--pk),transparent);background-size:40% 100%;background-repeat:no-repeat;animation:fl 2.6s linear infinite}
+@keyframes fl{from{background-position:-40% 0}to{background-position:140% 0}}
+.pipe div{position:relative;text-align:center;font-size:clamp(11px,2.8vw,14px);font-weight:500}
+.pipe div:before{content:"";display:block;width:32px;height:32px;margin:0 auto 8px;border-radius:50%;background:var(--bg);border:2px solid var(--ac)}
+.pipe small{display:block;color:var(--mu);font-size:clamp(10px,2.4vw,12px);font-weight:400}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-top:14px}
+.stat{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px 16px}
+.stat b{display:block;font:800 26px Sora,sans-serif;color:var(--ac)}
+.stat span{font-size:13px;color:var(--mu)}
+section{margin:0 0 56px}
+h2{font:800 clamp(24px,5vw,34px) Sora,sans-serif;letter-spacing:-.02em;margin:0 0 6px}
+h2+p{margin:0 0 20px;color:var(--mu)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:20px 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.sk{border-top:3px solid var(--c,var(--ac));transition:transform .2s}
+.sk:hover{transform:translateY(-4px)}
+.sk h3{font:600 15px Sora,sans-serif;margin:0 0 12px;color:var(--c,var(--ac))}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;background:var(--chip);border-radius:7px;padding:3px 10px}
+.proj{border:1px solid transparent;background:linear-gradient(var(--bg),var(--bg)) padding-box,linear-gradient(120deg,var(--cy),var(--pk)) border-box;padding:0;margin-bottom:16px}
+.proj>div{background:var(--card);border-radius:13px;padding:22px}
+.proj h3{font:800 20px Sora,sans-serif;margin:0 0 12px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 14px;font-size:13px;font-weight:500}
+.flow span{border:1px solid var(--bd);border-radius:7px;padding:3px 10px;background:var(--bg)}
+.flow i{font-style:normal;color:var(--pk)}
+ul.l{margin:0 0 14px;padding-left:18px;color:var(--mu)}
+ul.l li{margin:5px 0}
+.exp{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 16px;margin-bottom:6px}
+.exp h3{font:800 20px Sora,sans-serif;margin:0}
+.exp span{font-size:13px;border:1px solid var(--bd);border-radius:99px;padding:3px 12px;background:var(--bg);color:var(--mu)}
+.org{color:var(--ac);font-weight:500;margin:0 0 10px}
+.soc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:22px;text-align:left}
+.soc a{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--tx);border:1px solid var(--bd);background:var(--bg);border-radius:12px;padding:14px 16px;transition:transform .15s,border-color .15s}
+.soc a:hover{transform:translateY(-3px);border-color:var(--ac)}
+.soc .ic{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 0 0 1px var(--bd)}
+.soc svg{width:22px;height:22px;fill:currentColor}
+.soc b{display:block;font:600 16px Sora,sans-serif}
+.soc small{display:block;color:var(--mu);font-size:13px;word-break:break-all}
+.cta{text-align:center;padding:34px 22px}
+.cta h2{margin-bottom:10px}
+.cta .btns{justify-content:center;margin:20px 0 0}
+footer{text-align:center;color:var(--mu);font-size:14px;margin-top:26px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<nav><div><b>AS</b><span><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#reach">Contact</a></span></div></nav>
+<main>
+<header class="hero">
+<span class="pill"><i></i>Open to Cloud and DevOps roles</span>
+<h1>Ayub Sultan <b>Shetsandi</b></h1>
+<p class="role">Cloud and DevOps Engineer</p>
+<p class="mu">Pune, India</p>
+<div class="btns"><a class="btn p" href="#projects">View projects</a><a class="btn" href="https://www.linkedin.com/in/ayub-shetsandi-29b4268b/">LinkedIn</a><a class="btn" href="https://github.com/Ayub-Devops">GitHub</a></div>
+<div class="pipe" role="img" aria-label="Delivery pipeline: code, build, test, deploy, observe">
+<div>Code<small>Git</small></div><div>Build<small>Docker</small></div><div>Test<small>CI</small></div><div>Deploy<small>ArgoCD</small></div><div>Observe<small>Grafana</small></div>
+</div>
+</header>
+
+<section id="about"><h2>About</h2><p>Automating the cloud, end to end.</p>
+<div class="card"><p>I build and automate cloud infrastructure on AWS with Terraform, run workloads on Kubernetes, and keep them observable with metrics, logs and alerts. I like replacing manual setup with repeatable pipelines that anyone on a team can run.</p></div>
+<div class="stats"><div class="stat"><b>10+</b><span>AWS services used</span></div><div class="stat"><b>2</b><span>Infrastructure projects</span></div><div class="stat"><b>100%</b><span>Infrastructure as code</span></div></div></section>
+
+<section id="skills"><h2>Skills</h2><p>The tools I use to ship and run software.</p><div class="grid">
+<div class="card sk" style="--c:var(--cy)"><h3>Cloud</h3><ul class="chips"><li>AWS</li><li>EC2</li><li>VPC</li><li>ALB</li><li>RDS</li><li>DynamoDB</li><li>API Gateway</li><li>Route 53</li><li>Auto Scaling</li><li>Lambda</li><li>EKS</li><li>IAM</li><li>S3</li><li>CloudWatch</li></ul></div>
+<div class="card sk" style="--c:var(--pk)"><h3>Infrastructure as code</h3><ul class="chips"><li>Terraform</li><li>Ansible</li></ul></div>
+<div class="card sk"><h3>CI/CD and GitOps</h3><ul class="chips"><li>Jenkins</li><li>GitHub Actions</li><li>ArgoCD</li><li>Git</li><li>GitHub</li></ul></div>
+<div class="card sk" style="--c:var(--cy)"><h3>Containers</h3><ul class="chips"><li>Docker</li><li>Kubernetes</li><li>Amazon EKS</li><li>NGINX Ingress</li></ul></div>
+<div class="card sk" style="--c:var(--pk)"><h3>Monitoring and logging</h3><ul class="chips"><li>Prometheus</li><li>Grafana</li><li>Elasticsearch</li><li>Fluent Bit</li><li>Kibana</li><li>PagerDuty</li></ul></div>
+<div class="card sk"><h3>Systems and scripting</h3><ul class="chips"><li>Linux</li><li>Nginx</li><li>Bash</li><li>Python</li></ul></div>
+<div class="card sk" style="--c:var(--cy)"><h3>Databases</h3><ul class="chips"><li>MySQL (RDS)</li><li>DynamoDB</li></ul></div>
+</div></section>
+
+<section id="experience"><h2>Experience</h2><p>Where I work now.</p>
+<div class="card"><div class="exp"><h3>Cloud Support</h3><span>25 Sep 2025 – Present</span></div><p class="org">API Enterprises</p><ul class="l"><li>Provide cloud support, backed by hands-on hardware and networking knowledge.</li></ul><ul class="chips"><li>Cloud</li><li>Hardware</li><li>Networking</li></ul></div></section>
+
+<section id="projects"><h2>Projects</h2><p>Infrastructure built with code, not clicks.</p>
+<div class="card proj"><div><h3>AWS full-stack project with monitoring</h3>
+<div class="flow"><span>Route 53</span><i>→</i><span>ALB</span><i>→</i><span>EC2 + Auto Scaling</span><i>→</i><span>API Gateway</span><i>→</i><span>RDS and DynamoDB</span></div>
+<ul class="l"><li>Wrote Terraform to provision a three-tier web application: VPC, bastion host, frontend and backend EC2 instances behind Application Load Balancers.</li><li>Added Launch Templates and Auto Scaling Groups for scalable, highly available capacity.</li><li>Used RDS MySQL and DynamoDB for data, API Gateway as the entry point for backend APIs, and Route 53 to map a domain to the load balancer.</li><li>Connected monitoring alerts to PagerDuty so incidents reach the on-call engineer.</li></ul>
+<ul class="chips"><li>AWS</li><li>Terraform</li><li>Nginx</li><li>Linux</li><li>PagerDuty</li></ul></div></div>
+<div class="card proj"><div><h3>Microservices on AWS EKS</h3>
+<div class="flow"><span>GitHub</span><i>→</i><span>ArgoCD</span><i>→</i><span>EKS</span><i>→</i><span>NGINX Ingress</span><i>→</i><span>Prometheus, Grafana, EFK</span></div>
+<ul class="l"><li>Provisioned the EKS cluster and AWS infrastructure with Terraform.</li><li>Deployed microservices to Kubernetes and used ArgoCD to sync releases from a GitHub repository (GitOps).</li><li>Routed external traffic with NGINX Ingress.</li><li>Tracked cluster and app metrics with Prometheus and Grafana, and centralized logs with Fluent Bit, Elasticsearch and Kibana.</li></ul>
+<ul class="chips"><li>Kubernetes</li><li>Terraform</li><li>GitOps</li><li>Observability</li></ul></div></div>
+</section>
+
+<section id="edu"><h2>Education</h2><div class="card"><p>Master of Computer Applications (MCA)</p></div></section>
+
+<section id="reach"><div class="card cta"><h2>Let’s build a cloud-ready tomorrow</h2><p class="mu">Pune, India</p>
+<div class="soc"><a href="https://www.linkedin.com/in/ayub-shetsandi-29b4268b/"><span class="ic" style="background:#0a66c2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.94 5a2 2 0 11-4-.002 2 2 0 014 .002zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68z"/></svg></span><span><b>LinkedIn</b><small>ayub-shetsandi-29b4268b</small></span></a><a href="https://github.com/Ayub-Devops"><span class="ic" style="background:#24292f"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></span><span><b>GitHub</b><small>Ayub-Devops</small></span></a></div></div>
+<footer>Ayub Sultan Shetsandi</footer></section>
+</main>
+<script>
+(function(){
+var c=document.getElementById('bg'),x=c.getContext('2d'),W=0,H=0,N,E,P=[],S=[],T=0;
+var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+var cols=['47,180,255','125,107,255','226,75,216','90,220,200'];
+function rnd(s){return function(){s|=0;s=s+0x6D2B79F5|0;var t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function build(){
+var r=rnd(11),n=Math.min(70,Math.round(W*H/20000));N=[];
+for(var i=0;i<n;i++)N.push({x:r()*W,y:r()*H,h:i%7===0});
+E=[];
+N.forEach(function(a,i){
+var d=N.map(function(b,j){return{j:j,d:Math.hypot(a.x-b.x,a.y-b.y)}}).filter(function(o){return o.j!==i}).sort(function(p,q){return p.d-q.d});
+for(var k=0;k<(a.h?3:2);k++){var j=d[k].j;if(!E.some(function(e){return(e[0]===i&&e[1]===j)||(e[0]===j&&e[1]===i)}))E.push([i,j])}
+});
+S=[];for(i=0;i<Math.round(W/22);i++)S.push({x:r()*W,y:r()*H,v:.4+r()*1.1,l:20+r()*70,c:cols[i%4]});
+P=[];
+}
+function size(){var d=window.devicePixelRatio||1,w=innerWidth,h=innerHeight;if(w===W&&Math.abs(h-H)<120)return;W=w;H=h;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);build()}
+function spawn(){var e=E[Math.random()*E.length|0],f=Math.random()<.5;P.push({a:f?e[1]:e[0],b:f?e[0]:e[1],t:0,s:.006+Math.random()*.012,c:cols[Math.random()*4|0]})}
+function draw(){
+x.clearRect(0,0,W,H);T++;
+S.forEach(function(s){
+var g=x.createLinearGradient(s.x,s.y-s.l,s.x,s.y);g.addColorStop(0,'rgba('+s.c+',0)');g.addColorStop(1,'rgba('+s.c+',.3)');
+x.strokeStyle=g;x.lineWidth=1;x.beginPath();x.moveTo(s.x,s.y-s.l);x.lineTo(s.x,s.y);x.stroke();
+if(!reduce){s.y+=s.v;if(s.y-s.l>H){s.y=0;s.x=Math.random()*W}}
+});
+x.strokeStyle='rgba(120,140,255,.18)';x.lineWidth=1;x.beginPath();
+E.forEach(function(e){x.moveTo(N[e[0]].x,N[e[0]].y);x.lineTo(N[e[1]].x,N[e[1]].y)});x.stroke();
+if(!reduce&&P.length<80&&Math.random()<.5)spawn();
+for(var i=P.length-1;i>=0;i--){
+var p=P[i],a=N[p.a],b=N[p.b];p.t+=reduce?0:p.s;
+var px=a.x+(b.x-a.x)*p.t,py=a.y+(b.y-a.y)*p.t,q=Math.max(p.t-.12,0),tx=a.x+(b.x-a.x)*q,ty=a.y+(b.y-a.y)*q;
+var g=x.createLinearGradient(tx,ty,px,py);g.addColorStop(0,'rgba('+p.c+',0)');g.addColorStop(1,'rgba('+p.c+',.95)');
+x.strokeStyle=g;x.lineWidth=2;x.beginPath();x.moveTo(tx,ty);x.lineTo(px,py);x.stroke();
+x.fillStyle='rgb('+p.c+')';x.beginPath();x.arc(px,py,2.4,0,6.3);x.fill();
+if(p.t>=1)P.splice(i,1);
+}
+N.forEach(function(n){
+if(n.h){var k=(T%120)/120;x.strokeStyle='rgba(226,75,216,'+(.5*(1-k))+')';x.lineWidth=1.5;x.beginPath();x.arc(n.x,n.y,5+k*20,0,6.3);x.stroke();x.fillStyle='#e24bd8';x.beginPath();x.arc(n.x,n.y,3.5,0,6.3);x.fill()}
+else{x.fillStyle='rgba(143,180,255,.7)';x.beginPath();x.arc(n.x,n.y,1.8,0,6.3);x.fill()}
+});
+if(!reduce)requestAnimationFrame(draw);
+}
+size();draw();
+var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){size();if(reduce)draw()},120)});
+})();
+</script>
+</body>
+</html>
